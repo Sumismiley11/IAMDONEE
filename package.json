@@ -1,0 +1,10 @@
+{
+  "name": "webcraft-academy",
+  "version": "1.0.0",
+  "description": "Fun web dev learning platform with pixel art design",
+  "scripts": {
+    "start": "npx serve . -p 3000 --no-clipboard",
+    "dev": "npx serve . -p 3000"
+  },
+  "dependencies": {}
+}

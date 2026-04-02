@@ -1,0 +1,81 @@
+// data/ideas.js — Project idea suggestions
+
+export const IDEAS = [
+  {
+    id: 'portfolio',
+    emoji: '👤',
+    title: 'My Portfolio',
+    desc: 'Showcase your skills & projects',
+    prompt: 'A personal portfolio website to showcase my work and skills',
+  },
+  {
+    id: 'blog',
+    emoji: '✍️',
+    title: 'Blog',
+    desc: 'Share your thoughts & stories',
+    prompt: 'A personal blog website to share my articles and stories',
+  },
+  {
+    id: 'restaurant',
+    emoji: '🍕',
+    title: 'Restaurant',
+    desc: 'Menu, location & reservations',
+    prompt: 'A restaurant website with menu, photos and contact info',
+  },
+  {
+    id: 'pet-shop',
+    emoji: '🐾',
+    title: 'Pet Shop',
+    desc: 'Cute shop for animal lovers',
+    prompt: 'A pet shop website with products, gallery and about us',
+  },
+  {
+    id: 'music',
+    emoji: '🎵',
+    title: 'Music Page',
+    desc: 'Artist or band website',
+    prompt: 'A music artist website with songs, tours and biography',
+  },
+  {
+    id: 'recipe',
+    emoji: '🍳',
+    title: 'Recipe Site',
+    desc: 'Share your cooking secrets',
+    prompt: 'A recipe website with dishes, ingredients and cooking steps',
+  },
+  {
+    id: 'photography',
+    emoji: '📸',
+    title: 'Photography',
+    desc: 'A gorgeous photo gallery',
+    prompt: 'A photography portfolio website with gallery and booking info',
+  },
+  {
+    id: 'event',
+    emoji: '🎉',
+    title: 'Event Page',
+    desc: 'Promote your event or party',
+    prompt: 'An event landing page with date, schedule and RSVP form',
+  },
+  {
+    id: 'fitness',
+    emoji: '💪',
+    title: 'Fitness/Gym',
+    desc: 'Trainer or gym website',
+    prompt: 'A fitness trainer website with classes, testimonials and pricing',
+  },
+  {
+    id: 'fashion',
+    emoji: '👗',
+    title: 'Fashion Brand',
+    desc: 'Stylish clothing store look',
+    prompt: 'A fashion brand website with collections, lookbook and shop',
+  },
+  {
+    id: 'custom',
+    emoji: '✨',
+    title: 'My Own Idea',
+    desc: 'Something totally unique!',
+    prompt: '',
+  },
+];
